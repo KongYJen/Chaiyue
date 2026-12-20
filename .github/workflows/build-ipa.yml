@@ -52,4 +52,4 @@ jobs:
         with:
           name: Chaiyue-iOS-Unsigned-IPA
           path: Chaiyue.ipa
-          retention-days: 14name: Build Chaiyue IPA
+          retention-days: 14
